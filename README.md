@@ -26,10 +26,10 @@ while staff and admins manage packages, bookings and customer queries.
 ## Screenshots
 
 ### Home Page
-![Home Page](Screenshots/home.png)
+![Home Page](Screenshots/Home.png)
 
 ### Packages
-![Packages](Screenshots/packages.png)
+![Packages](Screenshots/Packages.png)
 
 ## Tech Stack
 - **Backend:** PHP

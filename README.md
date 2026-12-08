@@ -23,6 +23,13 @@ while staff and admins manage packages, bookings and customer queries.
 - Manage users and staff
 - Assign queries to staff
 - View reports
+## Screenshots
+
+### Home Page
+![Home Page](Screenshots/home.png)
+
+### Packages
+![Packages](Screenshots/packages.png)
 
 ## Tech Stack
 - **Backend:** PHP
